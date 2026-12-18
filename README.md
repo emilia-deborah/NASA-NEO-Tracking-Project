@@ -57,7 +57,7 @@ Implements 15 SQL queries to investigate:
 - Asteroids approaching within 0.05 AU.
 
 ### 5. Interactive Streamlit Dashboard
-[Access the NASA NEO Tracking & Insights Dashboard]([https://light-poems-grab.loca.lt/])
+[Access the NASA NEO Tracking & Insights Dashboard at https://light-poems-grab.loca.lt/]
 The dashboard provides:
 - A dropdown menu to explore the 15 SQL analyses.
 - Date-range filtering.
