@@ -58,6 +58,7 @@ Implements 15 SQL queries to investigate:
 
 ### 5. Interactive Streamlit Dashboard
 [Access the NASA NEO Tracking & Insights Dashboard at https://light-poems-grab.loca.lt/]
+
 The dashboard provides:
 - A dropdown menu to explore the 15 SQL analyses.
 - Date-range filtering.
@@ -70,7 +71,7 @@ The dashboard provides:
 
 ## Live Dashboard
 
-[Access the NASA NEO Tracking & Insights Dashboard]([https://light-poems-grab.loca.lt/])
+[Access the NASA NEO Tracking & Insights Dashboard][https://light-poems-grab.loca.lt/]
 
 *Note: The dashboard is hosted through a temporary LocalTunnel connection and requires the Google Colab session to remain active.*
 
